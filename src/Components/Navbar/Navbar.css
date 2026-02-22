@@ -1,0 +1,110 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    padding: 16px;
+    box-shadow: 0 1px 3px -2px black;
+    
+}
+.navlogo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+    
+}
+.navlogo img{
+    width: 150px;
+   
+   
+}
+
+.logos{
+    max-width: 40px;
+    /* Adjust the width as needed */
+    max-height: 100px;
+    /* Adjust the height as needed */
+    
+   
+}
+.login{
+    max-width: 72px;
+    /* Adjust the width as needed */
+    max-height: 100px;
+    
+}
+.user{
+    max-width: 45px;
+    /* Adjust the width as needed */
+    max-height: 100px; 
+   
+}
+.navmenu{
+    display: flex;
+    
+    align-items: center;
+    list-style: none;
+    gap:90px;
+    font-weight: 400;
+    font-size: 16px;
+    text-decoration: none;
+    
+}
+.navmenu li{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    cursor: pointer;
+   
+}
+.navmenu li a{
+    text-decoration: none; /* Remove underline */
+    color: inherit; /* Inherit text color from the parent */
+    cursor: pointer; /* Show pointer cursor on hover */
+
+    
+}
+.navmenu hr{
+border: none;
+width: 80%;
+height: 3px;
+border-radius: 10px;
+background-color: red;
+}
+.nav-login-cart{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+.nav-login-cart button{
+width: 85px;
+height: 55px;
+outline: none;
+border: 1px solid #7a7a7a;
+border-radius: 75px;
+color: #515151;
+font-size: 20px;
+font-weight: 500;
+cursor: pointer;
+
+}
+
+.nav-login-cart button:active{
+background:navy;
+}
+.nav-cart-count{
+    width: 22px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    margin-left: -55px;
+    border-radius: 11px;
+    font-size: 14px;
+    color: white;
+    background-color: red;
+}
+

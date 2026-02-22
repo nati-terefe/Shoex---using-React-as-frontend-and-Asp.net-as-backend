@@ -1,0 +1,143 @@
+.showcase {
+    position: relative;
+    width: 100%;
+    min-height: 100vh; /* Adjust the height*/
+  }
+.showcase img{
+  
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    position: absolute;
+    top: 150%;
+    left: 0.1%;
+    
+}
+.showcase button{
+    position: absolute;
+    top: 1250px; /* Adjust the top position */
+    right: 40px; 
+  padding: 14px 72px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #3498db;
+  border: none;
+ 
+  border-radius: 8px;
+  cursor: pointer;
+
+ 
+}
+.title p{
+    position: absolute;
+    top: 630px;
+    left: 42%;   
+    font-size: 30px;
+    font-family:monospace;
+}
+.shop button{
+    position: absolute;
+    top: 80%;
+    left: 80%;  
+    padding: 14px 72px;
+    
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #3498db;
+    /* background-color:#273469; */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    z-index: 1;
+}
+
+.men img{
+  
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    position: absolute;
+    top: 230%;
+    left: 0%;  
+
+}
+.men button{
+    position: relative;
+    top: 1008px;  /* Adjust the top position */
+    right: -460px;
+    padding: 14px 72px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #3498db;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+    
+}
+.women img{
+  
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    position: absolute;
+    top: 230%;
+    left: 50%;  
+
+}
+.women button{
+    position: relative;
+    top: 960px; /* Adjust the top position  */
+    right: -1100px;
+    padding: 14px 72px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #3498db;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+}
+.accessories img{
+  
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    position: absolute;
+    top: 290%;
+    left: 1px;  
+    
+
+}
+.accessories button{
+    position: relative;
+    top: 1250px; /* Adjust the top position */
+    right: -1080px;
+    padding: 14px 72px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #3498db;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+}

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>ShoeX/Contact us</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      background-image: url("./database/back17.jpg");
+      background-size: cover;
+      background-repeat: repeat;
+      max-width: 100%;
+      height: auto;
+      font-family: Arial, sans-serif;
+    }
+
+    .menu {
+      display: none;
+    }
+
+    .menulink {
+      justify-content: space-between;
+    }
+
+    .page-contact {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f9f9f9;
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .page-contact h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .page-contact p {
+      margin-bottom: 20px;
+    }
+
+    .page-contact label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .page-contact input,
+    .page-contact textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      resize: vertical;
+    }
+
+    .page-contact button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .page-contact button:hover {
+      background-color: #45a049;
+    }
+
+    /* Message box styles */
+    .message-box {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 20px;
+      background-color: #4CAF50;
+      color: white;
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      z-index: 1000;
+      text-align: center;
+    }
+
+    #closeButton {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Mobile Styles */
+    @media (max-width: 600px) {
+      .page-contact {
+        padding: 10px;
+      }
+
+      .page-contact h1 {
+        font-size: 20px;
+      }
+
+      .page-contact p {
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+
+      .page-contact input,
+      .page-contact textarea {
+        font-size: 14px;
+        padding: 5px;
+      }
+
+      .page-contact button {
+        padding: 5px 10px;
+        font-size: 14px;
+      }
+
+      .menu {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: transparent;
+        color: white;
+        font-size: 17px;
+        cursor: pointer;
+        max-width: 50px;
+        max-height: 50px;
+        position: relative;
+        top: 60px;
+        right: 120px;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        border-top: 10px solid black;
+        list-style-type: none;
+        background-color: gray;
+        color: white;
+        gap: 10px;
+        padding-top: 1px;
+        align-items: center;
+        position: absolute;
+        top: 100px;
+        width: 45%;
+        left: -10px;
+        border: none;
+      }
+
+      .menu:hover+.nav-links,
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu:hover {
+        flex-grow: 1;
+        border: 1px solid cyan;
+        background-color: #007bff;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="./database/logo.png" alt="logo">
+    </div>
+    <nav>
+      <img src="vectors/menu (1).png" class="menu" alt="">
+      <ul class="nav-links">
+        <li><a class="nav-link" href="/">Home</a></li>
+        <li><a class="nav-link" href="showcase.html">Showcase</a></li>
+        <li><a class="nav-link" href="about.html">About us</a></li>
+        <li><a class="nav-link" href="contact.html">Contact us</a></li>
+        <li><a class="nav-link" href="FAQ.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-contact">
+      <h1>Contact us</h1>
+      <p>Contact us for any kind of question or misinformation about our showcase. First check the FAQ if your question is there. If not, contact us using the information provided.</p>
+      <p>Email: shoex@gmail.com</p>
+      <p>Phone: +251937675360</p>
+
+      <form id="contactForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="button" onclick="validateAndSubmit()">Submit</button>
+      </form>
+
+      <!-- Message box -->
+      <div id="messageBox" class="message-box" style="display: none;">
+        <span id="closeButton" onclick="closeMessageBox()">&times;</span>
+        Your query has been submitted!
+      </div>
+    </section>
+  </main>
+  <script>
+    // Existing script to make the menu items stay when clicked
+    const menu = document.querySelector('.menu');
+    const menuLinks = document.querySelectorAll('.nav-links');
+
+    menu.addEventListener('click', function() {
+      menuLinks.forEach(link => link.classList.toggle('active'));
+    });
+
+    // New script for form validation and submission
+    function validateAndSubmit() {
+      // Get form inputs
+      const nameInput = document.getElementById('name');
+      const emailInput = document.getElementById('email');
+      const messageInput = document.getElementById('message');
+
+      // Check if any inputs are empty
+      if (!nameInput.value || !emailInput.value || !messageInput.value) {
+        alert('Please fill out all fields');
+        return;
+      }
+
+      // Assuming the form is successfully submitted, show the message box
+      document.getElementById('messageBox').style.display = 'block';
+   // Clear form fields
+        nameInput.value = '';
+        emailInput.value = '';
+        messageInput.value = '';
+    }
+
+    // Function to close the message box
+    function closeMessageBox() {
+      document.getElementById('messageBox').style.display = 'none';
+    }
+  </script>
+</body>
+
+</html>

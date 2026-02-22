@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>ShoeX/FAQ</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+    body {
+        background-image: url("database/back18.jpg");
+        background-size: cover;
+        background-repeat: repeat;
+        max-width: 100%;
+        height: auto;
+    }
+    .menu{
+    display: none;
+   }
+  .menulink{
+   justify-content: space-between;
+    }
+    .logo-container {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .logo-container img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .nav-links {
+        text-align: center;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .nav-links li {
+        display: inline-block;
+        margin: 0 10px;
+    }
+
+    .nav-links a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .page-faq {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #f9f9f9;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .page-faq h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .collapsible {
+        background-color: #007bff;
+        color: white;
+        cursor: pointer;
+        padding: 18px;
+        width: 100%;
+        border: none;
+        text-align: left;
+        outline: none;
+        font-size: 15px;
+        position: relative;
+        margin-bottom: 10px;
+    }
+
+    .content {
+        padding: 0 18px;
+        display: none;
+        overflow: hidden;
+        background-color: #f1f1f1;
+        width: 100%;
+        position: relative;
+    }
+
+    .collapsible:after {
+        content: '\02795'; /* Unicode character for "plus" sign (+) */
+        font-size: 13px;
+        color: white;
+        float: right;
+        margin-left: 5px;
+    }
+
+    .active:after {
+        content: "\2796"; /* Unicode character for "minus" sign (-) */
+    }
+
+    /* Mobile Styles */
+    @media only screen and (max-width: 600px) {
+        .page-faq {
+            padding: 10px;
+        }
+
+        .page-faq h1 {
+            font-size: 20px;
+        }
+
+        .collapsible {
+            font-size: 14px;
+            padding: 10px;
+        }
+        /* ////////////////////////////////menu ////////////////////////// */
+/* Menu icon */
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color:transparent;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  max-width: 50px;
+  max-height: 50px;
+  position: relative;
+  top:60px;
+  right: 120px;
+}
+
+/* Links in header */
+ .nav-links {
+  display: none;
+  flex-direction: column; 
+  border-top: 10px solid black;
+  list-style-type: none;
+  background-color:gray;
+  color: white;
+  gap: 10px;
+  padding-top: 1px;
+  align-items: center;
+  position: absolute;
+  top:100px; 
+  width:45%;
+  left: -10px;
+  border: none;
+  z-index: 2;
+  /* to give it priority over the dropdown */
+}
+
+/* Hover effect on menu icon */
+
+.menu:hover + .nav-links ,
+.nav-links.active {
+  display: flex;
+}
+
+/* Hover effect on menu icon */
+.menu:hover {
+  flex-grow: 1;
+  border: 1px solid cyan;
+  background-color: #007bff;
+}
+
+  /* ///////////////////////////////////////////////////////////////////// */
+    }
+</style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="./database/logo.png" alt="logo">
+        </div>
+        <nav>
+          <img src="vectors/menu (1).png"  class="menu"alt="">
+          <ul class="nav-links">
+              <li><a class="nav-link" href="/">Home</a></li>
+              <li><a class="nav-link" href="showcase.html">Showcase</a></li>
+              <li><a class="nav-link" href="about.html">About us</a></li>
+              <li><a class="nav-link" href="contact.html">Contact us</a></li>
+              <li><a class="nav-link" href="FAQ.html">FAQ</a></li>
+          </ul>
+      </nav>
+    </header>
+    <main>
+        <section class="page-faq">
+            <h1>FAQ</h1>
+        </section>
+        <button type="button" class="collapsible">1. Where can we buy the shoes in the showcase?</button>
+        <div class="content">
+            <p>You can use the name provided and search it on the brand's website.</p>
+        </div>
+        <button type="button" class="collapsible">2. How often do you update your showcase?</button>
+        <div class="content">
+            <p>Weekly.</p>
+        </div>
+        <button type="button" class="collapsible">3. How do you find the trend?</button>
+        <div class="content">
+            <p>We have a team specifically for this purpose.</p>
+        </div>
+        <button type="button" class="collapsible">4. How can we contact you?</button>
+        <div class="content">
+            <p>First, check the FAQ. If your question is not there, use the "Contact us" tab and follow the instructions.</p>
+        </div>
+    </main>
+</body>
+</html>
+
+<script>
+    // ////////////////////////////////////// code for collapsible //////////////////////
+var coll = document.getElementsByClassName("collapsible");
+var i;
+
+for (i = 0; i < coll.length; i++) {
+  coll[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var content = this.nextElementSibling;
+    if (content.style.display === "block") {
+      content.style.display = "none";
+    } else {
+      content.style.display = "block";
+    }
+  });
+}
+var coll = document.getElementsByClassName("collapsible2");
+var i;
+
+for (i = 0; i < coll.length; i++) {
+  coll[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var content = this.nextElementSibling;
+    if (content.style.display === "block") {
+      content.style.display = "none";
+    } else {
+      content.style.display = "block";
+    }
+  });
+}
+var coll = document.getElementsByClassName("collapsible3");
+var i;
+
+for (i = 0; i < coll.length; i++) {
+  coll[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var content = this.nextElementSibling;
+    if (content.style.display === "block") {
+      content.style.display = "none";
+    } else {
+      content.style.display = "block";
+    }
+  });
+}
+var coll = document.getElementsByClassName("collapsible4");
+var i;
+
+for (i = 0; i < coll.length; i++) {
+  coll[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var content = this.nextElementSibling;
+    if (content.style.display === "block") {
+      content.style.display = "none";
+    } else {
+      content.style.display = "block";
+    }
+  });
+}
+
+// code to make the menu items stay when clicked
+const menu = document.querySelector('.menu');
+const menuLinks = document.querySelectorAll('.nav-links');
+
+menu.addEventListener('click', function() {
+  menuLinks.forEach(link => link.classList.toggle('active'));
+});
+///////////////////////////////////////////////////////////////
+</script>

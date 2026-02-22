@@ -1,0 +1,39 @@
+.App {
+    margin: 0 auto;
+    padding: 100px;
+    width: 350px;
+    /* background-color: #ffffff05;
+  
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(25px);
+     */
+   
+  }
+.image {
+  
+    min-height: 100%;
+    min-width: 100%;
+    position: fixed;
+    background-color: brown;
+    background-image: url('alexander-rotker-l8p1aWZqHvE-unsplash.jpg');
+    background-repeat: no-repeat;
+    background-size: cover; /* Add this property to cover the entire background */
+    
+   } 
+   .center{
+    /* background-color: aliceblue;
+  
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    
+
+    backdrop-filter: blur(500px);
+    -webkit-backdrop-filter: blur(125px); */
+  
+   }
+   
+  
+   
+  

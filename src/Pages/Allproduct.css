@@ -1,0 +1,119 @@
+
+.product-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* height: 100vh; */
+  
+  margin-top: 120px;
+  margin-left: -300px;
+  
+}
+
+
+.product-table {
+  width: 84%; 
+  max-width: 800px;
+  height: 400px;
+  border-collapse: collapse;
+  margin-top: -110px;
+  margin-left: 150px;
+  border-radius: 20px;
+  
+  
+
+}
+.product-table th, .product-table td {
+  border: 1px solid lightgray;
+  padding: 40px;
+  text-align: left;
+  
+  
+}
+
+.product-table th {
+  background-color:#3498db;
+  margin: 20px;
+}
+
+.product-table td {
+    background-color:rgba(141, 141, 141, 0.068);
+    margin: 20px;
+  }
+  
+.product-table img {
+  max-width: 50px;
+  height: auto;
+}
+.editbutton{
+    background-color: #3498db;
+    margin: 5px;
+    border-radius: 65px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    padding: 12px 20px;
+}
+.deletebutton{
+    background-color: rgb(255, 17, 17);
+    margin: 5px;
+    border-radius: 65px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    padding: 12px 15px;
+}
+.savebutton{
+  background-color:green;
+    margin: 5px;
+    border-radius: 65px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    padding: 12px 15px;
+}
+
+
+/* choose file css */
+/* AddProduct.css */
+.file-input-wrapper {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+}
+
+.file-input {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0;
+  padding: 0;
+  font-size: 20px; 
+  cursor: pointer;
+  opacity: 0;
+}
+
+.file-label {
+  display: inline-block;
+  padding: 10px;
+  background-color: #4caf50; 
+  color: white;
+  cursor: pointer;
+}
+
+/*  indicate that a file has been selected */
+.file-label-selected {
+  background-color: #45a049; /* Darker green color */
+}
+
+.filter-container button {
+  background-color:rgb(32, 31, 31);
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 65px;
+  cursor: pointer;
+  font-size: 16px;
+ 
+}
+

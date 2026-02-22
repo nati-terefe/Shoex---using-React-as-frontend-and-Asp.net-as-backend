@@ -1,0 +1,56 @@
+
+.filter-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    
+    
+    margin-right: 20px; /* Adjust as needed */
+    margin-top: -20px; /* Adjust as needed */
+    
+   
+  }
+  
+   .filter-container button {
+    /* background-color:rgb(32, 31, 31);
+    color: #fff; */
+    padding: 12px 20px;
+    /* border: none;
+    border-radius: 65px;
+    cursor: pointer;
+    font-size: 16px; */
+   
+  } 
+  .filter-container button:hover{
+    background-color: #3498db;
+  }
+  .filter-container {
+    display: flex;
+  flex-direction: row;
+  background-color:rgba(214, 214, 214, 0.5); 
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1); 
+  transition: box-shadow 0.3s ease; 
+  padding: 30px;
+  border-radius: 20px;
+  margin-right: 20px; /* Adjust as needed */
+  margin-top: 20px; /* Adjust as needed */
+  justify-content: space-between;
+  }
+  .color-buttons{
+    display: flex;
+    position: absolute;
+    flex-direction: row;
+    align-items: center;
+    margin-right: 370px; /* Adjust as needed */
+    margin-top: 25px; /* Adjust as needed */
+    
+    
+   
+}
+
+.shoestype-buttons{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    margin-top: -20px; 
+}

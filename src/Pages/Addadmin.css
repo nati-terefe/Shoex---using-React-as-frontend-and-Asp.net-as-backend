@@ -1,0 +1,40 @@
+
+  
+  
+  .background-image {
+    background-image: url(../Components/Assets/show.png);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .form-container {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px; /* Adjust width as needed */
+    max-width: 90%; /* Ensure it's responsive */
+  }
+  
+  .form-container h2 {
+    text-align: center;
+  }
+  
+  .form-container div {
+    margin-top: 10px;
+  }
+  
+  /* Remove border around username TextField */
+  .form-container div:nth-child(1) .MuiOutlinedInput-root {
+    border: none;
+    border-radius: 5px; /* Optional: Add border-radius if needed */
+    box-shadow: none;
+  }
+  
+  .form-container button {
+    margin-top: 10px;
+  }
+  

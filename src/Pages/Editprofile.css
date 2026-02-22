@@ -1,0 +1,82 @@
+.profile-container {
+    min-width: 380px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  .page-container{
+    background-image: url(../Components/Assets/the-best-football-practice-equipment-and-gear-by-nike.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .edit-profile-title {
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .password-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+  }
+  
+  .password-input{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+  }
+  
+  .password-input:disabled {
+    background-color: #f9f9f9;
+  }
+  
+  .password-input:focus {
+    outline: none;
+    border-color: #4caf50;
+  }
+  
+  .edit-buttons{
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(0, 0, 255);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  .delete-buttons{
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(197, 20, 20);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  .edit-buttons:hover {
+    background-color: #45a049;
+  }
+  
+  .error-message {
+    color: #ff0000;
+    margin-top: 4px;
+  }
+  
+  .success-message {
+    color: #008000;
+    margin-top: 4px;
+  }
+  

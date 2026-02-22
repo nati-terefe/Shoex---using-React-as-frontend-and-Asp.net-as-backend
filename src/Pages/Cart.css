@@ -1,0 +1,139 @@
+.cart-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-image: url('../Components/Assets/back17.jpg'); /* Replace with your image path */
+}
+  
+  /* Cart Table */
+  .cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .cart-table th, .cart-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  .cart-table th {
+    background-color: #007bff;
+    color: #fff;
+  }
+  .cart-table td {
+    background-color: #f9f9f9;
+  }
+  /* Cart Actions */
+  .cart-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    
+  }
+  
+  .cart-actions{
+    background-color: #007bff;
+    margin: 5px;
+    border-radius: 65px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    color: white;
+  }
+  .cart-table button {
+    background-color: #007bff;
+    color: #fff;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    padding: 12px 20px;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #0056b3;
+  }
+  .cart-item-image {
+    width: 100px; /* Adjust the width as needed */
+    height: 100px; /* Adjust the height as needed */
+    object-fit: cover; /* Adjust the object-fit property as needed */
+  }
+  .bg{
+    background-color: red;
+  }
+  
+
+
+
+  
+
+  
+
+
+
+
+
+
+
+
+  .cart-container {
+    position: relative;
+    background-color: transparent;
+  }
+  
+  .blur-layer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../Components/Assets/back17.jpg'); /* Replace with your image path */
+    background-size: cover;
+    backdrop-filter: blur(10px); /* Blurred background effect */
+    z-index: 1; /* Place the blur layer above the content */
+  }
+  
+  .cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 2; /* Place the content above the blur layer */
+    
+  }
+  
+  .cart-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+    backdrop-filter: blur(15px); /* Adjust the blur intensity as needed */
+    -webkit-backdrop-filter: blur(50px);
+    background-color: #ffffff6c; /* Adjust the background color and opacity as needed */
+    z-index: 3; /* Ensure the cart items are above the blur layer */
+  }
+  
+ 
+  
+  .item-image {
+    flex: 1;
+  }
+  
+  .item-info {
+    flex: 2;
+  }
+  
+  .item-actions {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    
+  }
